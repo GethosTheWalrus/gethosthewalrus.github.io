@@ -1,9 +1,29 @@
 {
   "feed": {
     "version": "1.0",
-    "updated": "2026-07-02T00:00:00Z"
+    "updated": "2026-12-07T00:00:00Z"
   },
   "updates": [
+    {
+      "version": {
+        "major": 1,
+        "minor": 2,
+        "build": 0
+      },
+      "title": "Multiple Temporal servers and iPhone Duo support",
+      "description": "This update adds multi-server support so you can manage and switch between several Temporal clusters, and a first-class iPhone Duo experience with adaptive layouts across the entire app.",
+      "notes": [
+        "Added saved server profiles so you can add, edit, and switch between multiple Temporal servers without reconfiguring the app",
+        "Namespaces are now remembered per server, so each cluster keeps its own namespace selection",
+        "Existing single-server settings are migrated automatically into the new server list",
+        "Added first-class iPhone Duo layouts across every screen, with adaptive navigation for folded and unfolded use",
+        "Added a floating navigation dock on Duo with a separate action bar, plus multi-column workflow list and detail views",
+        "Consolidated workflow and schedule actions into a single Actions sheet on Duo layouts",
+        "Workflow lists now refresh on reconnect instead of on every heartbeat, making large lists feel faster",
+        "Server identity is now shown in heartbeat status and audit logs so activity is traceable across clusters"
+      ],
+      "date": "2026-12-07T00:00:00Z"
+    },
     {
       "version": {
         "major": 1,
